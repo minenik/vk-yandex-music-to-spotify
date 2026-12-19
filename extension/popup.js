@@ -23,7 +23,7 @@ async function ensureContentScript(tabId) {
 
 exportButton.addEventListener('click', async () => {
   const tab = await activeTab();
-  if (!tab?.id || !/^https:\/\/(vk\.com|music\.yandex\.ru)\//.test(tab.url || '')) {
+  if (!tab?.id || !/^https:\/\/(vk\.com|vk\.ru|music\.yandex\.ru)\//.test(tab.url || '')) {
     setStatus('Откройте страницу VK Музыки или Яндекс Музыки.');
     return;
   }
